@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  color: #e2e8f0;
+  background: #020617;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html { background: #020617; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button, input, textarea, select { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+::selection { background: rgba(99, 102, 241, .35); color: white; }
+
+.field-label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  color: #cbd5e1;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.field-input {
+  width: 100%;
+  border: 1px solid #1e293b;
+  border-radius: 0.875rem;
+  background: rgba(2, 6, 23, 0.55);
+  padding: 0.75rem 0.875rem;
+  color: #f8fafc;
+  outline: none;
+}
+.field-input:focus {
+  border-color: rgba(99, 102, 241, 0.75);
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1);
+}
+.primary-button, .secondary-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  border-radius: 0.875rem;
+  padding: 0.65rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  transition: all 180ms ease;
+}
+.primary-button { border: 1px solid #6366f1; background: #6366f1; color: white; box-shadow: 0 10px 30px rgba(79, 70, 229, 0.16); }
+.primary-button:hover { background: #4f46e5; border-color: #818cf8; transform: translateY(-1px); }
+.primary-button:disabled { cursor: not-allowed; opacity: 0.6; }
+.secondary-button { border: 1px solid #1e293b; background: rgba(15, 23, 42, 0.65); color: #cbd5e1; }
+.secondary-button:hover { border-color: #475569; background: #1e293b; color: white; }
+
+* { box-sizing: border-box; }
